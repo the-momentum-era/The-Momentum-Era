@@ -602,6 +602,16 @@ em { font-style: italic; }
 
 /* ---------- 15. CONTACT (dark) ---------- */
 .section-dark .btn-light { margin-top: 36px; }
+.contact-email {
+  margin-top: 20px;
+  font-size: .9rem;
+  color: rgba(255,255,255,.6);
+}
+.contact-email a {
+  color: var(--pink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 
 /* ---------- 16. FOOTER ---------- */
 .footer {
