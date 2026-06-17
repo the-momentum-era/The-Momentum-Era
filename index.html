@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The Momentum Era — a creator growth and launch strategy partnership. We help creators, experts, and personal brands turn attention into structured growth, clear offers, and sustainable revenue." />
+  <title>The Momentum Era — Creator Growth &amp; Launch Strategy</title>
+
+  <!-- Google Fonts: Playfair Display (elegant serif headings) + Inter (clean body text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Site styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       STICKY NAVIGATION BAR
+       Stays fixed at the top while scrolling. Links use #anchors
+       for smooth scrolling (handled in style.css + script.js).
+  ============================================================ -->
+  <header class="navbar" id="top">
+    <div class="container nav-inner">
+      <!-- Brand wordmark (text only — no image logo) -->
+      <a class="brand" href="#top">
+        The Momentum <span class="brand-accent">Era</span>
+      </a>
+
+      <!-- Desktop navigation links -->
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#services">What We Do</a>
+        <a href="#process">How We Work</a>
+        <a href="#work">Our Work</a>
+        <a href="#founders">Founders</a>
+        <a href="#terms">Policy</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <!-- Header call-to-action button -->
+      <a class="btn btn-solid nav-cta" href="#contact">Work With Us</a>
+
+      <!-- Mobile menu toggle button (controlled by script.js) -->
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile dropdown navigation (shown/hidden via script.js) -->
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+      <a href="#about">About</a>
+      <a href="#services">What We Do</a>
+      <a href="#process">How We Work</a>
+      <a href="#work">Our Work</a>
+      <a href="#founders">Founders</a>
+      <a href="#terms">Policy</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-solid mobile-cta" href="#contact">Work With Us</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         1. HERO SECTION  (text only — no hero/stock image)
+    ============================================================ -->
+    <section class="hero" id="hero">
+      <!-- Soft decorative CSS shapes (no images) -->
+      <div class="hero-decor" aria-hidden="true">
+        <span class="blob blob-pink"></span>
+        <span class="blob blob-lavender"></span>
+      </div>
+
+      <div class="container hero-inner">
+        <p class="eyebrow reveal">Creator Growth &amp; Launch Strategy Partnership</p>
+        <h1 class="hero-title reveal" style="--delay:.1s">
+          We help creators turn attention into
+          <em>launch-ready growth systems.</em>
+        </h1>
+        <p class="hero-sub reveal" style="--delay:.2s">
+          Audience research, positioning, content strategy, funnels, and launch
+          preparation for creators and experts ready to grow with structure.
+        </p>
+        <div class="hero-actions reveal" style="--delay:.3s">
+          <a class="btn btn-solid" href="#contact">Work With Us</a>
+          <a class="btn btn-outline" href="#services">Explore What We Do</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         2. ABOUT SECTION
+    ============================================================ -->
+    <section class="section" id="about">
+      <div class="container narrow center">
+        <p class="section-label reveal">About</p>
+        <h2 class="section-title reveal" style="--delay:.05s">
+          A partnership built for <em>structured growth</em>
+        </h2>
+        <p class="lead reveal" style="--delay:.1s">
+          The Momentum Era is a creator growth and launch strategy partnership
+          founded by <strong>Maria Mohamed</strong> and <strong>Rawshan Ahmady</strong>.
+          We combine audience psychology, strategic research, systems, and
+          execution support to help creators build clearer brands, stronger
+          offers, and more consistent growth.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         3. WHAT WE DO — service cards
+    ============================================================ -->
+    <section class="section section-tint" id="services">
+      <div class="container">
+        <div class="section-head center">
+          <p class="section-label reveal">What We Do</p>
+          <h2 class="section-title reveal" style="--delay:.05s">
+            Everything a creator needs to <em>grow with intention</em>
+          </h2>
+        </div>
+
+        <div class="card-grid">
+          <!-- Each card is one service. Edit the h3 + p to change content. -->
+          <article class="card reveal">
+            <span class="card-num">01</span>
+            <h3>Audience Research &amp; Insights</h3>
+            <p>Understand who your audience really is — their behavior, desires, and the language that moves them.</p>
+          </article>
+
+          <article class="card reveal" style="--delay:.05s">
+            <span class="card-num">02</span>
+            <h3>Creator Audits</h3>
+            <p>A clear-eyed review of your brand, content, offer, and growth system to find what's working and what's missing.</p>
+          </article>
+
+          <article class="card reveal" style="--delay:.1s">
+            <span class="card-num">03</span>
+            <h3>Positioning &amp; Messaging</h3>
+            <p>Sharpen how you're seen so the right people instantly understand why you're for them.</p>
+          </article>
+
+          <article class="card reveal" style="--delay:.15s">
+            <span class="card-num">04</span>
+            <h3>Content Strategy</h3>
+            <p>A content direction that builds trust, attracts the right audience, and leads naturally toward your offers.</p>
+          </article>
+
+          <article class="card reveal" style="--delay:.05s">
+            <span class="card-num">05</span>
+            <h3>Lead Magnets &amp; Funnels</h3>
+            <p>Turn followers into leads with valuable lead magnets and simple, well-structured funnels.</p>
+          </article>
+
+          <article class="card reveal" style="--delay:.1s">
+            <span class="card-num">06</span>
+            <h3>Webinar &amp; Launch Strategy</h3>
+            <p>Plan and prepare launches and webinars with structure, clarity, and a sequence that converts.</p>
+          </article>
+
+          <article class="card reveal" style="--delay:.15s">
+            <span class="card-num">07</span>
+            <h3>Growth Systems</h3>
+            <p>Repeatable systems and workflows so growth becomes consistent instead of accidental.</p>
+          </article>
+
+          <article class="card reveal" style="--delay:.2s">
+            <span class="card-num">08</span>
+            <h3>Offer Development</h3>
+            <p>Shape offers that genuinely serve your audience and create sustainable, honest revenue.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         4. HOW WE WORK — 5-step process
+    ============================================================ -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head center">
+          <p class="section-label reveal">How We Work</p>
+          <h2 class="section-title reveal" style="--delay:.05s">
+            A simple, proven <em>five-step process</em>
+          </h2>
+        </div>
+
+        <ol class="process">
+          <li class="step reveal">
+            <span class="step-num">01</span>
+            <div class="step-body">
+              <h3>Audit</h3>
+              <p>We review the creator's brand, content, offer, audience, and current growth system.</p>
+            </div>
+          </li>
+          <li class="step reveal" style="--delay:.05s">
+            <span class="step-num">02</span>
+            <div class="step-body">
+              <h3>Research</h3>
+              <p>We analyze audience behavior, pain points, desires, competitors, and positioning gaps.</p>
+            </div>
+          </li>
+          <li class="step reveal" style="--delay:.1s">
+            <span class="step-num">03</span>
+            <div class="step-body">
+              <h3>Strategy</h3>
+              <p>We refine messaging, offers, content direction, and the creator's growth opportunities.</p>
+            </div>
+          </li>
+          <li class="step reveal" style="--delay:.15s">
+            <span class="step-num">04</span>
+            <div class="step-body">
+              <h3>Build</h3>
+              <p>We support the creation of lead magnets, email sequences, funnels, webinar structures, and launch assets.</p>
+            </div>
+          </li>
+          <li class="step reveal" style="--delay:.2s">
+            <span class="step-num">05</span>
+            <div class="step-body">
+              <h3>Optimize</h3>
+              <p>We track results, improve content, refine systems, and adjust strategy based on real audience data.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         5. CURRENT WORK / EARLY CASE STUDY
+    ============================================================ -->
+    <section class="section section-tint" id="work">
+      <div class="container narrow">
+        <div class="section-head center">
+          <p class="section-label reveal">Current Work</p>
+          <h2 class="section-title reveal" style="--delay:.05s">Current Creator Project</h2>
+        </div>
+
+        <div class="work-card reveal" style="--delay:.1s">
+          <p>
+            We are currently working with creators across different niches,
+            including personal development and interior design. Our work includes
+            lead magnet development, email sequences, audience research, content
+            refinement, webinar preparation, and launch strategy.
+          </p>
+
+          <!-- Highlight stat — honest, growth-focused, no revenue claims -->
+          <div class="highlight">
+            <div class="highlight-stat">
+              <span class="from">~9K</span>
+              <span class="arrow" aria-hidden="true">&rarr;</span>
+              <span class="to">~12K</span>
+            </div>
+            <p class="highlight-text">
+              One current creator grew from around 9K followers to nearly 12K
+              followers within three weeks while we were supporting the growth
+              and launch foundation.
+            </p>
+          </div>
+
+          <p class="note">
+            Some projects are ongoing, and case studies are being documented as
+            results continue to grow.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         6. TESTIMONIALS — anonymous client quotes
+    ============================================================ -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section-head center">
+          <p class="section-label reveal">Testimonials</p>
+          <h2 class="section-title reveal" style="--delay:.05s">
+            In our clients' <em>own words</em>
+          </h2>
+        </div>
+
+        <div class="quote-grid">
+          <figure class="quote reveal">
+            <blockquote>"The lead magnet looks fantastic. Thank you for taking the time to refine it&mdash;I really appreciate your work."</blockquote>
+            <figcaption>Creator Client</figcaption>
+          </figure>
+          <figure class="quote reveal" style="--delay:.07s">
+            <blockquote>"I really like the way you collaborate and communicate."</blockquote>
+            <figcaption>Creator Client</figcaption>
+          </figure>
+          <figure class="quote reveal" style="--delay:.14s">
+            <blockquote>"I would prefer to work long-term because I like your process and how we are building together."</blockquote>
+            <figcaption>Creator Client</figcaption>
+          </figure>
+        </div>
+
+        <p class="note center reveal">Client names are kept private unless permission is given.</p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         7. OUR ROLES — founder cards
+         Images live in the images/ folder:
+           images/maria.jpg   = Maria Mohamed's photo
+           images/rawshan.jpg = faceless Muslim woman image
+    ============================================================ -->
+    <section class="section section-tint" id="founders">
+      <div class="container">
+        <div class="section-head center">
+          <p class="section-label reveal">Our Roles</p>
+          <h2 class="section-title reveal" style="--delay:.05s">The founders behind <em>The Momentum Era</em></h2>
+        </div>
+
+        <div class="founder-grid">
+          <!-- Founder 1: Maria -->
+          <article class="founder reveal">
+            <div class="founder-photo">
+              <img src="images/maria.jpg" alt="Maria Mohamed, Co-Founder &amp; Growth Strategist" loading="lazy" />
+            </div>
+            <h3>Maria Mohamed</h3>
+            <p class="founder-role">Co-Founder &amp; Growth Strategist</p>
+            <ul class="founder-bio">
+              <li>Audience Research &amp; Insights</li>
+              <li>Creator Audits</li>
+              <li>Positioning &amp; Messaging</li>
+              <li>Launch Strategy</li>
+              <li>Offer Development</li>
+              <li>Creator Communication</li>
+              <li>Content Direction</li>
+            </ul>
+          </article>
+
+          <!-- Founder 2: Rawshan -->
+          <article class="founder reveal" style="--delay:.1s">
+            <div class="founder-photo">
+              <img src="images/rawshan.jpg" alt="Rawshan Ahmady, Co-Founder &amp; Operations Strategist" loading="lazy" />
+            </div>
+            <h3>Rawshan Ahmady</h3>
+            <p class="founder-role">Co-Founder &amp; Operations Strategist</p>
+            <ul class="founder-bio">
+              <li>Outreach &amp; Partnerships</li>
+              <li>Documentation &amp; Research Support</li>
+              <li>Workflow &amp; Project Management</li>
+              <li>Systems &amp; Coordination</li>
+              <li>Launch Operations</li>
+              <li>Content Planning &amp; Content Pillars</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         8. WHO WE WORK WITH
+    ============================================================ -->
+    <section class="section" id="who">
+      <div class="container narrow center">
+        <p class="section-label reveal">Who We Work With</p>
+        <h2 class="section-title reveal" style="--delay:.05s">
+          For creators ready to <em>grow with structure</em>
+        </h2>
+        <p class="lead reveal" style="--delay:.1s">
+          Creators, experts, coaches, service providers, and personal brands who want to:
+        </p>
+        <ul class="pill-list reveal" style="--delay:.15s">
+          <li>Clarify their niche</li>
+          <li>Strengthen their content</li>
+          <li>Build offers</li>
+          <li>Create funnels</li>
+          <li>Prepare launches</li>
+          <li>Turn followers into leads and clients</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         9. TERMS & COLLABORATION POLICY
+         Honest, transparent expectations. No guarantees.
+    ============================================================ -->
+    <section class="section section-tint" id="terms">
+      <div class="container narrow">
+        <div class="section-head center">
+          <p class="section-label reveal">Terms &amp; Collaboration Policy</p>
+          <h2 class="section-title reveal" style="--delay:.05s">
+            How we <em>work together</em>
+          </h2>
+        </div>
+
+        <ul class="policy-list reveal" style="--delay:.1s">
+          <li>We work as strategic growth partners and collaborators.</li>
+          <li>We do not guarantee specific follower counts, sales, leads, or revenue.</li>
+          <li>We do not buy followers, fake engagement, or fake leads.</li>
+          <li>Growth depends on strategy, consistency, execution, audience response, and market conditions.</li>
+          <li>Client information and business data remain confidential.</li>
+          <li>Any testimonials or case studies are shared anonymously unless permission is given.</li>
+          <li>Final scope, responsibilities, duration, and revenue-sharing terms are defined in a written contract.</li>
+          <li>Either party may end the collaboration according to the agreed contract terms.</li>
+        </ul>
+
+        <!-- Short disclaimer -->
+        <p class="disclaimer reveal" style="--delay:.15s">
+          <strong>Disclaimer:</strong> Results vary from creator to creator. Our role is to provide strategy,
+          systems, and implementation support while outcomes depend on
+          collaboration and execution.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         10. CONTACT SECTION
+    ============================================================ -->
+    <section class="section section-dark" id="contact">
+      <div class="container narrow center">
+        <p class="section-label light reveal">Contact</p>
+        <h2 class="section-title light reveal" style="--delay:.05s">
+          Let's build your <em>next chapter</em>
+        </h2>
+        <p class="lead light reveal" style="--delay:.1s">
+          Interested in working with us? Send us a message and tell us about your
+          niche, offer, audience, and goals.
+        </p>
+        <!-- mailto link makes the CTA work immediately with no backend.
+             Replace the address to change where messages go. -->
+        <a class="btn btn-light reveal" style="--delay:.15s"
+           href="mailto:themomentumera@gmail.com?subject=Discovery%20Call%20%E2%80%94%20The%20Momentum%20Era&body=Niche%3A%0AOffer%3A%0AAudience%3A%0AGoals%3A">
+          Book a Discovery Call
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#top">The Momentum <span class="brand-accent">Era</span></a>
+      <p class="footer-tag">Creator growth &amp; launch strategy, built with structure.</p>
+      <p class="footer-copy">&copy; <span id="year"></span> The Momentum Era. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Site JavaScript: mobile menu, scroll animations, smooth scroll -->
+  <script src="script.js"></script>
+</body>
+</html>
